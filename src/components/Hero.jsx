@@ -209,16 +209,16 @@ const Hero = () => {
                         tracking-tight
                     ">
                         We Create <br />
-
-                        <span className="inline-flex items-center gap-4 whitespace-nowrap">
-                            Category
+High Converting Websites and Marketing Systems
+                        {/* <span className="inline-flex items-center gap-4 whitespace-nowrap">
+                            High Converting                    
                             <img
                                 src={bg}
                                 className="w-20 md:w-28 rounded-md object-cover"
                                 alt=""
-                            />
-                            Leaders
-                        </span>
+                            /> 
+                            Websites and Marketing Systems
+                        </span> */}
                     </h1>
 
                     <p className="mt-4 max-w-md text-white text-sm md:text-base">

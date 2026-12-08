@@ -1,0 +1,249 @@
+/* =========================================================
+   Navbar4 — always fixed to the top (rendered via portal)
+   ========================================================= */
+.nav4 {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  padding: 24px 50px 0;               /* floating gap = padding, animates to 0 on scroll */
+  transition: padding 0.35s ease;
+  box-sizing: border-box;
+}
+.nav4 *,
+.nav4 *::before,
+.nav4 *::after { box-sizing: border-box; }
+
+.nav4__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  padding: 0 28px;
+  max-width: 1800px;
+  margin: 0 auto;
+  border-radius: 999px;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  transition: background 0.35s ease, border-radius 0.35s ease, height 0.35s ease,
+    box-shadow 0.35s ease, color 0.35s ease, padding 0.35s ease;
+}
+
+/* ---------- State 1: at top (light floating pill) ---------- */
+.nav4--top .nav4__inner {
+  background: rgba(240, 240, 238, 0.75);
+  color: #1c1c1c;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+.nav4--top .nav4__cta { background: #000; color: #fff; }
+.nav4--top .nav4__logo img { filter: brightness(0.55) saturate(1.4); }
+
+/* ---------- State 2: scrolled (dark, flush to top, no gap) ---------- */
+.nav4--scrolled { padding: 0; }
+.nav4--scrolled .nav4__inner {
+  max-width: none;
+  height: 68px;
+  padding: 0 50px;
+  border-radius: 0 0 24px 24px;
+  background: rgba(20, 20, 20, 0.72);
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+}
+.nav4--scrolled .nav4__cta { background: #fff; color: #000; }
+.nav4--scrolled .nav4__logo img { filter: none; height: 48px; }
+
+/* ---------- Logo ---------- */
+.nav4__logo { display: flex; align-items: center; }
+.nav4__logo img {
+  height: 56px;
+  width: auto;
+  display: block;
+  transition: height 0.35s ease, filter 0.35s ease;
+}
+
+/* ---------- Desktop links ---------- */
+.nav4__links {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.nav4__item { position: relative; }
+.nav4__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 999px;
+  transition: background 0.2s;
+}
+.nav4__link:hover { background: rgba(127, 127, 127, 0.18); }
+.nav4__caret { transition: transform 0.2s; }
+.nav4__item.is-open .nav4__caret { transform: rotate(180deg); }
+
+/* ---------- Desktop submenu ---------- */
+.nav4__sub {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  min-width: 220px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  border-radius: 16px;
+  background: #fff;
+  color: #1c1c1c;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 8px);
+  transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+}
+.nav4__sub::before {            /* hover bridge */
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 0;
+  right: 0;
+  height: 14px;
+}
+.nav4__item.is-open .nav4__sub,
+.nav4__item:focus-within .nav4__sub {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 6px);
+}
+.nav4__sub a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 15px;
+  white-space: nowrap;
+}
+.nav4__sub a:hover { background: #f1f1ef; }
+
+/* ---------- CTA ---------- */
+.nav4__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.35s, color 0.35s;
+}
+
+/* ---------- Burger (hidden on desktop) ---------- */
+.nav4__burger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  position: relative;
+}
+.nav4__burger span {
+  position: absolute;
+  left: 11px;
+  right: 11px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 0.25s, opacity 0.25s, top 0.25s;
+}
+.nav4__burger span:nth-child(1) { top: 15px; }
+.nav4__burger span:nth-child(2) { top: 21px; }
+.nav4__burger span:nth-child(3) { top: 27px; }
+.nav4__burger.is-open span:nth-child(1) { top: 21px; transform: rotate(45deg); }
+.nav4__burger.is-open span:nth-child(2) { opacity: 0; }
+.nav4__burger.is-open span:nth-child(3) { top: 21px; transform: rotate(-45deg); }
+
+/* ---------- Mobile drawer ---------- */
+.nav4__drawer {
+  display: none;
+}
+
+@media (max-width: 1000px) {
+  .nav4 { padding: 12px 12px 0; }
+  .nav4--scrolled { padding: 0; }
+  .nav4__inner { height: 64px; padding: 0 16px; }
+  .nav4--scrolled .nav4__inner { height: 60px; padding: 0 16px; }
+  .nav4__logo img,
+  .nav4--scrolled .nav4__logo img { height: 40px; }
+
+  .nav4__links,
+  .nav4__inner > .nav4__cta { display: none; }
+  .nav4__burger { display: block; }
+
+  .nav4__drawer {
+    display: block;
+    position: fixed;
+    inset: 0;
+    padding: 96px 24px 32px;
+    background: rgba(15, 15, 15, 0.97);
+    color: #fff;
+    overflow-y: auto;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.25s, transform 0.25s, visibility 0.25s;
+    z-index: -1;                       /* sits behind the bar so the burger stays clickable */
+  }
+  .nav4__drawer.is-open { opacity: 1; visibility: visible; transform: none; }
+  .nav4__drawer ul { list-style: none; margin: 0; padding: 0; }
+
+  .nav4__dlink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 16px 4px;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font: inherit;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .nav4__dsub {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .nav4__dsub.is-open { max-height: 400px; }
+  .nav4__dsub a {
+    display: block;
+    padding: 12px 16px;
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    font-size: 17px;
+  }
+  .nav4__cta--drawer {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+    background: #fff;
+    color: #000;
+  }
+}

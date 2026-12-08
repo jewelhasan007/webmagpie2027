@@ -53,7 +53,7 @@ const Navbar = () => {
                     {/* Logo */}
                     <div className="flex items-center">
                         <img
-                            src="/public/logo.png"
+                            src="/public/logo-logo.png"
                             alt="Logo"
                             className="h-22 sm:h-10 md:h-22 w-auto object-contain"
                         />

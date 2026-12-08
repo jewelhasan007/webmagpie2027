@@ -4,7 +4,6 @@ import FeaturedWork from "../components/FeaturedWork";
 import Footer from "../components/Footer";
 import Hero from "../components/Hero";
 import LegacySection from "../components/LegacyStacked";
-import Nav from "../components/Nav";
 import NextHero from "../components/NextHero";
 import OurServices from "../components/OurServices";
 import ServicesMarquee from "../components/ServicesMarquee";
@@ -16,7 +15,7 @@ import WhatsNew from "../components/WhatsNew";
 const Home = () => {
     return (
         <div className=" text-white font-sans">
-            <Nav></Nav>
+          
             <Hero />
             <ClientLogos></ClientLogos>
             <NextHero></NextHero>
