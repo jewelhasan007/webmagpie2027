@@ -6,6 +6,7 @@ import Navbar2 from './components/Navbar2';
 import About from './components/About';
 import Contact from './components/Contact';
 import PricingPackages from './components/PricingPackages';
+import Faq from './components/Faq';
 
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
            <Route path="/about" element={<About />} />
            <Route path="/contact" element={<Contact />} />
            <Route path="/pricing" element={<PricingPackages />} />
+           <Route path="/faq" element={<Faq />} />
    
         </Routes>
       </div>
