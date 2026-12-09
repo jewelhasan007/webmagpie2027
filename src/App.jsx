@@ -26,7 +26,7 @@ function App() {
            <Route path="/process" element={<Process />} />
            <Route path="/resources" element={<Resources />} />
            <Route path="/services" element={<Services />} />
- 
+        <Route path="*" element={<h1>404 - Page Not Found</h1>} />
         </Routes>
       </div>
     </BrowserRouter>

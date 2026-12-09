@@ -1,9 +1,19 @@
 import { useEffect, useState } from "react";
+import { motion, AnimatePresence } from 'motion/react';
 
 
 const Hero = () => {
     const [loading, setLoading] = useState(true);
     const [scrollY, setScrollY] = useState(0);
+      const words = ["Build", "Design", "Grow", "Transform", "Launch"];
+  const [index, setIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setIndex((prev) => (prev + 1) % words.length);
+    }, 2000);
+    return () => clearInterval(interval);
+  }, []);
 
     // 🔥 LOADER TIMER
     useEffect(() => {
@@ -25,17 +35,16 @@ const Hero = () => {
     const opacity = Math.max(1 - scrollY / 500, 0);
 
     const platforms = [
-        "Website Development",
+        "Website Design & Development",
         "Landing Pages",
         "E-Commerce",
-        "Webdesign",
-        "UX/UI",
-        "Website Optimization",
+        "UX/UI Design",
         "Shopify",
     ];
 
-    const bg =
-        "https://rise-atseven.transforms.svdcdn.com/production/images/Pooky-Rechargable-Doorstop-Cordless-100-Straight-Empire-Pendant-Silk-Ikat-Shade-in-Black-and-Cream-Atlas-44-Single-chukka-Cordless-95-scaled-1-1.jpg?w=2560&h=1707&q=100&auto=format&fit=crop&dm=1750847623&s=2e6f5684a2dcbdbd148a651a17aafe47";
+    const bg = "./hero/hero001.png";
+    // const bg =
+    //     "https://rise-atseven.transforms.svdcdn.com/production/images/Pooky-Rechargable-Doorstop-Cordless-100-Straight-Empire-Pendant-Silk-Ikat-Shade-in-Black-and-Cream-Atlas-44-Single-chukka-Cordless-95-scaled-1-1.jpg?w=2560&h=1707&q=100&auto=format&fit=crop&dm=1750847623&s=2e6f5684a2dcbdbd148a651a17aafe47";
 
     return (
         // Full-bleed: no side padding / top margin, so the image runs
@@ -77,34 +86,39 @@ const Hero = () => {
                         opacity,
                     }}
                 >
-                    {/* <p className="text-[10px] sm:text-xs tracking-[0.3em] uppercase text-white">
-                        #1 Most recommended <br /> content marketing agency
-                    </p> */}
+<motion.h1
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6, delay: 0.1 }}
+  className="
+    mt-6
+    text-white
+    text-[2.2rem] sm:text-[3rem] md:text-[3.8rem] lg:text-[6rem]
+    leading-[1.05]
+    font-medium
+    tracking-tight
+  "
+>
+  We{" "}
+  <span className="inline-grid align-bottom overflow-hidden">
+    <AnimatePresence mode="wait">
+      <motion.span
+        key={words[index]}
+        initial={{ opacity: 0, y: 30 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, y: -30 }}
+        transition={{ duration: 0.4 }}
+        className="col-start-1 row-start-1 text-white"
+      >
+        {words[index]}
+      </motion.span>
+    </AnimatePresence>
+  </span>
+  <br />
 
-                    <h1 className="
-                        mt-6
-                        text-white
-                        text-[2.2rem] sm:text-[3rem] md:text-[3.8rem] lg:text-[6rem]
-                        leading-[1.1]
-                        font-medium
-                        tracking-tight
-                    ">
-                        We Create <br />
-High Converting Websites and Marketing Systems
-                        {/* <span className="inline-flex items-center gap-4 whitespace-nowrap">
-                            High Converting                    
-                            <img
-                                src={bg}
-                                className="w-20 md:w-28 rounded-md object-cover"
-                                alt=""
-                            /> 
-                            Websites and Marketing Systems
-                        </span> */}
-                    </h1>
-
-                    <p className="mt-4 max-w-md text-white text-sm md:text-base">
-                        on every searchable platform
-                    </p>
+  High Converting Websites and Marketing Systems
+</motion.h1>
+ {/* <p className="mt-4 max-w-md text-white text-sm md:text-base"> on every searchable platform</p> */}
 
                     <div className="mt-8 hidden lg:flex flex-wrap justify-center gap-6 text-sm text-white">
                         {platforms.map((item) => (
