@@ -71,7 +71,7 @@ const Footer = () => {
             {/* BIG TEXT */}
             <div className="mt-10">
                 <h1 className="text-[80px] md:text-[180px] leading-none font-semibold tracking-tight text-white/90">
-                    WebMagpie
+                Web<span className="text-white/60">Magpie</span>
                 </h1>
             </div>
 

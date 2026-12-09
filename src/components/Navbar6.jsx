@@ -587,9 +587,12 @@ const Navbar6 = () => {
               )}
             >
               Web
-              <span className={cn('transition-colors duration-300', scrolled ? 'text-white/60' : 'text-black/55')}>
+              <span className={cn('transition-colors duration-300', scrolled ? 'text-[#22C55E]' : 'text-black/55')}>
                 Magpie
               </span>
+              {/* <span className={cn('transition-colors duration-300', scrolled ? 'text-white/60' : 'text-black/55')}>
+                Magpie
+              </span> */}
             </span>
 
             <div className="relative h-[14px] overflow-hidden mt-1 hidden xl:block">

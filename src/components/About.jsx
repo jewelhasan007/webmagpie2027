@@ -1,85 +1,109 @@
 import React from 'react';
-import { motion } from 'motion/react';
-
-import { Users, Target, Shield, Award } from 'lucide-react';
+import { motion, useReducedMotion } from 'motion/react';
 import AboutSection from '../sections/AboutSection';
 import Testimonials from '../sections/Testimonials';
+import { Users, Target, Shield, Award } from 'lucide-react';
+
+/* ─────────────────────────────────────────────
+   DESIGN TOKENS (shared with Navbar, Contact, Pricing)
+   page   #f0f0ee    ink   #1c1c1c    panel #141414    body #555
+   Scale: text-sm / text-base for UI, text-4xl–5xl for the headline.
+   Spacing: standard Tailwind steps (4 / 6 / 8 / 12).
+───────────────────────────────────────────── */
+
+const values = [
+  {
+    title: 'Innovation',
+    description: 'We constantly push the boundaries of what is possible in the digital space.',
+    icon: Target,
+  },
+  {
+    title: 'Integrity',
+    description: 'We believe in transparent communication and building long-term trust with our partners.',
+    icon: Shield,
+  },
+  {
+    title: 'Excellence',
+    description: 'Our commitment to quality ensures that every project we deliver is world-class.',
+    icon: Award,
+  },
+  {
+    title: 'Collaboration',
+    description: 'We work closely with our clients to ensure their vision is perfectly realized.',
+    icon: Users,
+  },
+];
 
 const About = () => {
-  const values = [
-    {
-      title: 'Innovation',
-      description: 'We constantly push the boundaries of what is possible in the digital space.',
-      icon: Target,
-    },
-    {
-      title: 'Integrity',
-      description: 'We believe in transparent communication and building long-term trust with our partners.',
-      icon: Shield,
-    },
-    {
-      title: 'Excellence',
-      description: 'Our commitment to quality ensures that every project we deliver is world-class.',
-      icon: Award,
-    },
-    {
-      title: 'Collaboration',
-      description: 'We work closely with our clients to ensure their vision is perfectly realized.',
-      icon: Users,
-    },
-  ];
+  const reduce = useReducedMotion();
+
+  /* The one orchestrated moment: headline lines rise into place once. */
+  const rise = (i) =>
+    reduce
+      ? {}
+      : {
+          initial: { y: '110%' },
+          animate: { y: 0 },
+          transition: { duration: 0.7, delay: 0.1 + i * 0.1, ease: [0.16, 1, 0.3, 1] },
+        };
 
   return (
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="pt-32"
+      className="bg-[#f0f0ee] text-[#1c1c1c] pt-28"
     >
-      <div className="max-w-7xl mx-auto px-6 mb-24">
-        <div className="max-w-3xl">
-          <span className="text-[#162660] font-bold uppercase tracking-widest text-sm">Our Story</span>
-          <h1 className="text-5xl md:text-7xl font-display font-extrabold mt-4 mb-8">
-            Building The <span className="text-gradient">Digital Future</span> Together.
-          </h1>
-          <p className="text-xl text-[#475569] leading-relaxed">
-            Founded in 2020, Nexus Digital started with a simple mission: to help businesses leverage technology to achieve their full potential. Today, we are a global team of designers, developers, and strategists.
-          </p>
+        {/* ── Page Heading ── */}
+        <div className="text-center mb-16">
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.1 }}
+            className="text-5xl md:text-6xl font-extrabold  mt-2 mb-5 leading-tight"
+          >
+             Building the digital
+            <span className="text-black/55"> future together.</span>
+          </motion.h1>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2 }}
+            className=" max-w-2xl mx-auto text-lg leading-relaxed"
+          >
+            Founded in 2020, WebMagpie started with a simple mission: to help businesses
+          leverage technology to achieve their full potential. Today, we are a global team of
+          designers, developers, and strategists.
+          </motion.p>
         </div>
-      </div>
 
-  
-<AboutSection></AboutSection>
-      <section className="py-24 px-6 bg-[#162660]">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-20">
-            <h2 className="text-4xl font-display font-bold mb-6 text-white">Our Core Values</h2>
-            <p className="text-[#475569] max-w-2xl mx-auto">The principles that guide everything we do at Nexus Digital.</p>
+
+<AboutSection />
+
+      {/* ── CORE VALUES ── */}
+      <section className="px-4 md:px-6 py-12">
+        <div className="max-w-6xl mx-auto bg-[#141414] rounded-2xl p-6 md:p-8">
+          <div className="mb-8">
+            <h2 className="text-3xl font-bold tracking-tight text-white">Our core values</h2>
+            <p className="mt-2 max-w-lg text-base text-white/60">
+              The principles that guide everything we do at Nexus Digital.
+            </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {values.map((value, index) => (
-              <motion.div
-                key={value.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="bg-white border border-[#162660]/10 shadow-md p-10 rounded-3xl text-center group hover:border-[#162660]/50 transition-all"
-              >
-                <div className="w-16 h-16 bg-[#D0E6FD] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-[#162660] group-hover:text-white transition-colors">
-                  <value.icon size={32} className="text-[#162660] group-hover:text-white transition-colors" />
+          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {values.map((value) => (
+              <li key={value.title} className="group border-t border-white/15 pt-6">
+                <div className="w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center mb-4 transition-colors group-hover:bg-white group-hover:text-black">
+                  <value.icon size={18} />
                 </div>
-                <h3 className="text-xl font-bold mb-4 text-white">{value.title}</h3>
-                <p className="text-[#475569] text-sm leading-relaxed">{value.description}</p>
-              </motion.div>
+                <h3 className="text-lg font-semibold text-white mb-2">{value.title}</h3>
+                <p className="text-sm leading-relaxed text-white/60">{value.description}</p>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
-      
 <Testimonials></Testimonials>
-            
     </motion.div>
   );
 };

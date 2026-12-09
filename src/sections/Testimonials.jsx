@@ -1,54 +1,49 @@
 import React from 'react';
-import { motion } from 'motion/react';
 import { TESTIMONIALS } from '../constants';
 import { Quote } from 'lucide-react';
 
+/* ─────────────────────────────────────────────
+   DESIGN TOKENS (shared with Navbar, Contact, Pricing, About)
+   page   #f0f0ee    ink   #1c1c1c    body #555
+   Light cards here so the page alternates with the dark
+   "core values" panel above it on the About page.
+───────────────────────────────────────────── */
+
 const Testimonials = () => {
   return (
-    <section className="py-24 px-6 bg-[#162660]">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-20">
-          {/* <motion.span
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-[#D0E6FD] font-bold uppercase tracking-widest text-sm"
-          >
-            Client Feedback
-          </motion.span> */}
-          <h2 className="text-4xl md:text-5xl font-display font-bold mt-4 text-white">
-            What Our <span className="text-[#D0E6FD]">Partners</span> Say
-          </h2>
-        </div>
+    <section className="bg-[#f0f0ee] text-[#1c1c1c] px-4 md:px-6 pt-4 pb-16">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold tracking-tight mb-8">What our partners say</h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-          {TESTIMONIALS.map((testimonial, index) => (
-            <motion.div
+        <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+          {TESTIMONIALS.map((testimonial) => (
+            <li
               key={testimonial.id}
-              initial={{ opacity: 0, x: index % 2 === 0 ? -30 : 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="bg-white/5 border border-[#D0E6FD]/15 p-12 rounded-3xl relative hover:border-[#D0E6FD]/30 transition-all"
+              className="bg-white border border-black/10 rounded-2xl p-6 md:p-8 flex flex-col"
             >
-              <Quote className="absolute top-10 right-10 text-[#D0E6FD]/20 w-16 h-16" />
-              <p className="text-xl text-white/80 italic leading-relaxed mb-10 relative z-10">
-                "{testimonial.content}"
-              </p>
-              <div className="flex items-center gap-4">
+              <Quote size={20} className="text-black/25 mb-4" aria-hidden="true" />
+
+              <blockquote className="text-base leading-relaxed text-[#1c1c1c] mb-6 flex-1">
+                “{testimonial.content}”
+              </blockquote>
+
+              <div className="flex items-center gap-3 pt-6 border-t border-black/10">
                 <img
                   src={testimonial.avatar}
                   alt={testimonial.name}
-                  className="w-16 h-16 rounded-full border-2 border-[#D0E6FD]/40"
+                  className="w-10 h-10 rounded-full object-cover"
                   referrerPolicy="no-referrer"
                 />
                 <div>
-                  <h4 className="text-white font-bold text-lg">{testimonial.name}</h4>
-                  <p className="text-white/50 text-sm">{testimonial.role}, {testimonial.company}</p>
+                  <p className="text-sm font-semibold">{testimonial.name}</p>
+                  <p className="text-sm text-black/50">
+                    {testimonial.role}, {testimonial.company}
+                  </p>
                 </div>
               </div>
-            </motion.div>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

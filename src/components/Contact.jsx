@@ -114,7 +114,29 @@ const Contact = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-5xl md:text-6xl font-extrabold text-[#162660] mt-2 mb-5 leading-tight"
+            className="text-5xl md:text-6xl font-extrabold  mt-2 mb-5 leading-tight"
+          >
+            Tell us what you {" "}
+            <span className="text-black/55">Need</span>
+          </motion.h1>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2 }}
+            className=" max-w-2xl mx-auto text-lg leading-relaxed"
+          >
+            Have a question or a project in mind? We'd love to hear from you.
+            Fill out the form below and we'll get back to you as soon as possible.
+          </motion.p>
+        </div>
+
+        {/* ── Page Heading ──
+        <div className="text-center mb-16">
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.1 }}
+            className="text-5xl md:text-6xl font-extrabold text-[#162660]  mt-2 mb-5 leading-tight"
           >
             Tell us what you {" "}
             <span className="text-[#22C55E]">Need</span>
@@ -128,7 +150,7 @@ const Contact = () => {
             Have a question or a project in mind? We'd love to hear from you.
             Fill out the form below and we'll get back to you as soon as possible.
           </motion.p>
-        </div>
+        </div> */}
 
         {/* ── Headline ── */}
         {/* <header className="mb-10">
