@@ -82,8 +82,8 @@ const Footer = () => {
                 </p>
 
                 <div className="flex gap-4">
-                    <span className="hover:text-white cursor-pointer">Privacy Policy</span>
-                    <span className="hover:text-white cursor-pointer">Terms & conditions</span>
+                    <a href="/privacy" className="hover:text-white cursor-pointer">Privacy Policy</a>
+                    <a href="/terms" className="hover:text-white cursor-pointer">Terms & conditions</a>
                 </div>
             </div>
         </footer>
