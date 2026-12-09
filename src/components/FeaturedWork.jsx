@@ -6,37 +6,37 @@ gsap.registerPlugin(ScrollTrigger);
 
 const works = [
     {
-        title: "SIXT",
+        title: "SkinCare Brand - E-Commerce",
         year: "2023–2025",
         image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d",
         color: "bg-green-400",
     },
     {
-        title: "Magnet Trade - B2B",
+        title: "BookStore - E-Commerce",
         year: "2023–2024",
         image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
         color: "bg-blue-400",
     },
     {
-        title: "Leading E Sim brand globally",
+        title: "Portfolio Website - Personal Branding",
         year: "2023–2025",
         image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
         color: "bg-pink-300",
     },
     {
-        title: "SIXT",
+        title: "Landing Page for SaaS Product",
         year: "2023–2025",
         image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d",
         color: "bg-orange-300",
     },
     {
-        title: "Magnet Trade - B2B",
+        title: "Shopify Store for Fashion Brand",
         year: "2023–2024",
         image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
         color: "bg-purple-300",
     },
     {
-        title: "Leading E Sim brand globally",
+        title: "UX/UI Redesign for Mobile App",
         year: "2023–2025",
         image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
         color: "bg-yellow-300",

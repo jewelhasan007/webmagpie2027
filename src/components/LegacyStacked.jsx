@@ -112,21 +112,21 @@ gsap.registerPlugin(ScrollTrigger);
 
 const cards = [
     {
-        title: "Pioneers",
+        title: "Web Design",
         text: "We’re dedicated to creating the industry narrative that others follow 3 years from now.",
         image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
         bg: "#000000",
         color: "#ffffff",
     },
     {
-        title: "Disruptors",
+        title: "E-Commerce",
         text: "We challenge conventions and push boundaries across digital PR and social search.",
         image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
         bg: "#B8FFE9",
         color: "#000000",
     },
     {
-        title: "Leaders",
+        title: "Shopify",
         text: "Award-winning work shaping the future of multi-channel search experiences.",
         image: "https://images.unsplash.com/photo-1521336575822-6da63fb45455",
         bg: "#ffffff",

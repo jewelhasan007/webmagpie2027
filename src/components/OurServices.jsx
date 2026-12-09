@@ -1,27 +1,27 @@
 const OurServices = () => {
     const services = [
         {
-            name: "Digital PR",
+            name: "web design",
             img: "https://png.pngtree.com/thumb_back/fh260/background/20220721/pngtree-grass-in-back-light-with-blurred-background-plant-blurred-natural-photo-image_32819728.jpg",
         },
         {
-            name: "Search & Growth Strategy",
+            name: "E-Commerce",
             img: "https://cdn.pixabay.com/photo/2025/09/19/05/48/mountain-range-9842371_1280.jpg",
         },
         {
-            name: "Data & Insights",
+            name: "Landing Pages Design",
             img: "https://images.unsplash.com/photo-1521336575822-6da63fb45455",
         },
         {
-            name: "Organic Social & Content",
+            name: "Shopify",
             img: "https://images.unsplash.com/photo-1521336575822-6da63fb45455",
         },
         {
-            name: "Content Experience",
+            name: "Ux/UI",
             img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
         },
         {
-            name: "Onsite SEO",
+            name: "Website Development",
             img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
         },
     ];

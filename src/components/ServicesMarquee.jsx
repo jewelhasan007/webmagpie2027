@@ -3,19 +3,19 @@ import gsap from "gsap";
 
 const services = [
     {
-        text: "SEO STRATEGY",
+        text: "WEB DESIGN",
         image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
     },
     {
-        text: "SOCIAL FIRST CAMPAIGNS",
+        text: "E-COMMERCE",
         image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
     },
     {
-        text: "DIGITAL PR",
+        text: "SHOPFY",
         image: "https://images.unsplash.com/photo-1521336575822-6da63fb45455",
     },
     {
-        text: "CREATIVE CONTENT",
+        text: "UX/UI",
         image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
     },
 ];

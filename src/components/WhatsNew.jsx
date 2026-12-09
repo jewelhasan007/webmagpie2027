@@ -36,12 +36,12 @@ const WhatsNew = () => {
                 <div className="flex items-center gap-4">
                     <h2 className="flex items-center gap-4 text-5xl md:text-7xl font-semibold tracking-tight text-black">
                         <span>What's</span>
-
+{/* 
                         <img
                             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwjcPRKFn6VXVbGTgyK-ENDeW9Ql909gPwBA&s"
                             className="w-20 md:w-28 h-18 md:h-18 rounded-md object-cover"
                             alt=""
-                        />
+                        /> */}
 
                         <span>News</span>
                     </h2>

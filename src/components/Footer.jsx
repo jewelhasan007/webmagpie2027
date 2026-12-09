@@ -10,7 +10,7 @@ const Footer = () => {
                 {/* LEFT - EMAIL */}
                 <div className="md:col-span-2">
                     <h2 className="text-xl md:text-2xl mb-6 font-medium">
-                        Stay updated with Rise news
+                        Subscribe to our newsletter for the latest updates and insights.
                     </h2>
 
                     <div className="flex items-center bg-white/10 rounded-full overflow-hidden w-full max-w-md">
@@ -71,14 +71,14 @@ const Footer = () => {
             {/* BIG TEXT */}
             <div className="mt-10">
                 <h1 className="text-[80px] md:text-[180px] leading-none font-semibold tracking-tight text-white/90">
-                    Rise at Seven
+                    WebMagpie
                 </h1>
             </div>
 
             {/* BOTTOM */}
             <div className="flex flex-col md:flex-row justify-between items-center text-xs text-white/50 mt-6 gap-3">
                 <p>
-                    © 2025 Rise at Seven Ltd. All rights reserved · Company Number 11955187 · VAT Registered GB 322402945
+                    © 2026 WebMagpie. All rights reserved · Company Number 01534 733 799 · VAT Registered XX XXXX XXX
                 </p>
 
                 <div className="flex gap-4">

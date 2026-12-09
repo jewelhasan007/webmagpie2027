@@ -15,7 +15,6 @@ import WhatsNew from "../components/WhatsNew";
 const Home = () => {
     return (
         <div className=" text-white font-sans">
-          
             <Hero />
             <ClientLogos></ClientLogos>
             <NextHero></NextHero>
@@ -25,7 +24,6 @@ const Home = () => {
             <LegacySection></LegacySection>
             <WhatsNew></WhatsNew>
             <SnakeText></SnakeText>
-            <Footer></Footer>
         </div>
     );
 };
