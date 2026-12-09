@@ -8,6 +8,8 @@ import PricingPackages from './components/PricingPackages';
 import Faq from './components/Faq';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import Process from './components/Process';
+import Resources from './components/Resources';
+import Services from './components/Services';
 
 
 function App() {
@@ -22,7 +24,9 @@ function App() {
            <Route path="/faq" element={<Faq />} />
            <Route path="/privacy" element={<PrivacyPolicy />} />
            <Route path="/process" element={<Process />} />
-   
+           <Route path="/resources" element={<Resources />} />
+           <Route path="/services" element={<Services />} />
+ 
         </Routes>
       </div>
     </BrowserRouter>
