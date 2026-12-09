@@ -7,6 +7,7 @@ import About from './components/About';
 import Contact from './components/Contact';
 import PricingPackages from './components/PricingPackages';
 import Faq from './components/Faq';
+import PrivacyPolicy from './components/PrivacyPolicy';
 
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
            <Route path="/contact" element={<Contact />} />
            <Route path="/pricing" element={<PricingPackages />} />
            <Route path="/faq" element={<Faq />} />
+           <Route path="/policy" element={<PrivacyPolicy />} />
    
         </Routes>
       </div>
