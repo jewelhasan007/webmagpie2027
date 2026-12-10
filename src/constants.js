@@ -1,12 +1,13 @@
 
 export const SERVICES = [
+  // Web Design & Development
   {
     id: '1',
     title: 'Web Design & Development',
     description: 'High-performance, scalable web applications built with modern frameworks like React and Next.js.',
     icon: 'Code2',
     slug: 'web-development',
-    image: 'services/web.jpg',
+    image: 'services/web001.png',
     packages: [
       {
         name: "Basic",
@@ -54,14 +55,14 @@ export const SERVICES = [
       }
     ]
   },
-
+// E-commerce Solutions
   {
     id: '2',
     title: 'E-commerce Solutions',
     description: 'Custom online stores designed to convert visitors into loyal customers with seamless checkout experiences.',
     icon: 'ShoppingBag',
     slug: 'ecommerce',
-    image: '/services/ecommerce5.jpg',
+    image: '/services/ecommerce001.jpg',
     packages: [
       {
         name: "Basic",
@@ -115,14 +116,14 @@ export const SERVICES = [
       }
     ]
   },
-
+// seo & digital marketing
   {
     id: '3',
     title: 'SEO & Digital Marketing',
     description: 'Data-driven strategies to boost your online visibility and drive organic growth through search engines.',
     icon: 'TrendingUp',
     slug: 'seo-marketing',
-    image: '/services/seo.jpg',
+    image: '/services/seo001.jpg',
     packages: [
       {
         name: "Basic",
@@ -170,14 +171,14 @@ export const SERVICES = [
       }
     ]
   },
-
+// ux/ui design
   {
     id: '4',
     title: 'UI/UX Design',
     description: 'User-centric designs that blend aesthetics with functionality to provide intuitive digital experiences.',
     icon: 'Palette',
     slug: 'ui-ux-design',
-    image: '/services/uxui.png',
+    image: '/services/uxui001.png',
     packages: [
       {
         name: "Basic",
@@ -223,173 +224,230 @@ export const SERVICES = [
       }
     ]
   },
-
-  {
-    id: '5',
-    title: 'Branding & Identity',
-    description: 'Crafting unique brand stories and visual identities that resonate with your target audience.',
-    icon: 'Zap',
-    slug: 'branding',
-    image: '/services/branding.jpg',
-    packages: [
-      {
-        name: "Basic",
-        price: "$199",
-        features: [
-          "2 Logo Concepts",
-          "Basic Brand Color Palette",
-          "Typography Selection",
-          "High Resolution Logo Files",
-          "PNG, JPG, SVG Formats",
-          "3 Revisions",
-          "3–5 Days Delivery"
-        ]
-      },
-      {
-        name: "Premium",
-        price: "$499",
-        features: [
-          "4 Logo Concepts",
-          "Complete Brand Color Palette",
-          "Typography System",
-          "Business Card Design",
-          "Social Media Profile Graphics",
-          "Brand Style Guide (Mini)",
-          "Source Files Included",
-          "5 Revisions",
-          "7–10 Days Delivery"
-        ]
-      },
-      {
-        name: "Unlimited",
-        price: "$899+",
-        features: [
-          "Full Brand Identity Design",
-          "6+ Logo Concepts",
-          "Complete Brand Guidelines",
-          "Logo Variations & Icons",
-          "Stationery Design (Card, Letterhead)",
-          "Social Media Brand Kit",
-          "Marketing Asset Templates",
-          "Brand Strategy Consultation",
-          "Priority Support",
-          "Unlimited Revisions"
-        ]
-      }
-    ]
-  },
-
-  {
-    id: '6',
-    title: 'Mobile App Development',
-    description: 'Native and cross-platform mobile applications that deliver exceptional performance on all devices.',
-    icon: 'Smartphone',
-    slug: 'mobile-apps',
-      image: '/services/saas.jpg',
-    packages: [
-      {
-        name: "Basic",
-        price: "$499",
-        features: [
-          "Simple Mobile App",
-          "Up to 5 Screens",
-          "Basic UI Design",
-          "Android or iOS (Single Platform)",
-          "API Integration (Basic)",
-          "App Testing",
-          "7–10 Days Delivery",
-          "2 Revisions"
-        ]
-      },
-      {
-        name: "Premium",
-        price: "$999",
-        features: [
-          "Custom Mobile App",
-          "Up to 12 Screens",
-          "Advanced UI/UX Design",
-          "Android & iOS (Cross Platform)",
-          "Backend Integration",
-          "User Authentication System",
-          "Push Notifications",
-          "App Performance Optimization",
-          "14–21 Days Delivery",
-          "4 Revisions"
-        ]
-      },
-      {
-        name: "Unlimited",
-        price: "$1999+",
-        features: [
-          "Full-Scale Mobile Application",
-          "Unlimited Screens",
-          "Custom UI/UX Design",
-          "Advanced Backend System",
-          "API & Third-Party Integrations",
-          "Real-Time Features (Chat, Notifications)",
-          "Admin Dashboard",
-          "App Store & Play Store Deployment",
-          "Performance Optimization",
-          "Priority Support",
-          "Unlimited Revisions"
-        ]
-      }
-    ]
-  },
-
-  {
-    id: '7',
-    title: 'Logo Design',
-    description: 'Professional logo designs that capture your brand’s essence and make it memorable.',
-    icon: 'Image',
-    slug: 'logo-design',
-      image: '/services/logo.jpg',
-    packages: [
-      {
-        name: "Basic",
-        price: "$99",
-        features: [
-          "1 Logo Concept",
-          "PNG & JPG Files",
-          "2 Revisions",
-          "3–5 Days Delivery"
-        ]
-      },
-      {
-        name: "Premium",
-        price: "$199",
-        features: [
-          "3 Logo Concepts",
-          "PNG, JPG & SVG Files",
-          "Brand Color Suggestions",
-          "Typography Suggestions",
-          "5 Revisions",
-          "5–7 Days Delivery"
-        ]
-      },
-      {
-        name: "Unlimited",
-        price: "$399+",
-        features: [
-          "5+ Logo Concepts",
-          "Full Brand Color Palette",
-          "Typography & Icon Set",
-          "Source Files Included",
-          "Unlimited Revisions",
-          "Priority Support",
-          "7–10 Days Delivery"
-        ]
-      }
-    ]
-  },
-
+// branding & identity
+  // {
+  //   id: '5',
+  //   title: 'Branding & Identity',
+  //   description: 'Crafting unique brand stories and visual identities that resonate with your target audience.',
+  //   icon: 'Zap',
+  //   slug: 'branding',
+  //   image: '/services/branding001.jpg',
+  //   packages: [
+  //     {
+  //       name: "Basic",
+  //       price: "$199",
+  //       features: [
+  //         "2 Logo Concepts",
+  //         "Basic Brand Color Palette",
+  //         "Typography Selection",
+  //         "High Resolution Logo Files",
+  //         "PNG, JPG, SVG Formats",
+  //         "3 Revisions",
+  //         "3–5 Days Delivery"
+  //       ]
+  //     },
+  //     {
+  //       name: "Premium",
+  //       price: "$499",
+  //       features: [
+  //         "4 Logo Concepts",
+  //         "Complete Brand Color Palette",
+  //         "Typography System",
+  //         "Business Card Design",
+  //         "Social Media Profile Graphics",
+  //         "Brand Style Guide (Mini)",
+  //         "Source Files Included",
+  //         "5 Revisions",
+  //         "7–10 Days Delivery"
+  //       ]
+  //     },
+  //     {
+  //       name: "Unlimited",
+  //       price: "$899+",
+  //       features: [
+  //         "Full Brand Identity Design",
+  //         "6+ Logo Concepts",
+  //         "Complete Brand Guidelines",
+  //         "Logo Variations & Icons",
+  //         "Stationery Design (Card, Letterhead)",
+  //         "Social Media Brand Kit",
+  //         "Marketing Asset Templates",
+  //         "Brand Strategy Consultation",
+  //         "Priority Support",
+  //         "Unlimited Revisions"
+  //       ]
+  //     }
+  //   ]
+  // },
+// Mobile App Development
+  // {
+  //   id: '6',
+  //   title: 'Mobile App Development',
+  //   description: 'Native and cross-platform mobile applications that deliver exceptional performance on all devices.',
+  //   icon: 'Smartphone',
+  //   slug: 'mobile-apps',
+  //     image: '/services/saas001.jpg',
+  //   packages: [
+  //     {
+  //       name: "Basic",
+  //       price: "$499",
+  //       features: [
+  //         "Simple Mobile App",
+  //         "Up to 5 Screens",
+  //         "Basic UI Design",
+  //         "Android or iOS (Single Platform)",
+  //         "API Integration (Basic)",
+  //         "App Testing",
+  //         "7–10 Days Delivery",
+  //         "2 Revisions"
+  //       ]
+  //     },
+  //     {
+  //       name: "Premium",
+  //       price: "$999",
+  //       features: [
+  //         "Custom Mobile App",
+  //         "Up to 12 Screens",
+  //         "Advanced UI/UX Design",
+  //         "Android & iOS (Cross Platform)",
+  //         "Backend Integration",
+  //         "User Authentication System",
+  //         "Push Notifications",
+  //         "App Performance Optimization",
+  //         "14–21 Days Delivery",
+  //         "4 Revisions"
+  //       ]
+  //     },
+  //     {
+  //       name: "Unlimited",
+  //       price: "$1999+",
+  //       features: [
+  //         "Full-Scale Mobile Application",
+  //         "Unlimited Screens",
+  //         "Custom UI/UX Design",
+  //         "Advanced Backend System",
+  //         "API & Third-Party Integrations",
+  //         "Real-Time Features (Chat, Notifications)",
+  //         "Admin Dashboard",
+  //         "App Store & Play Store Deployment",
+  //         "Performance Optimization",
+  //         "Priority Support",
+  //         "Unlimited Revisions"
+  //       ]
+  //     }
+  //   ]
+  // },
+// Logo Design
+  // {
+  //   id: '7',
+  //   title: 'Logo Design',
+  //   description: 'Professional logo designs that capture your brand’s essence and make it memorable.',
+  //   icon: 'Image',
+  //   slug: 'logo-design',
+  //     image: '/services/logo001.jpg',
+  //   packages: [
+  //     {
+  //       name: "Basic",
+  //       price: "$99",
+  //       features: [
+  //         "1 Logo Concept",
+  //         "PNG & JPG Files",
+  //         "2 Revisions",
+  //         "3–5 Days Delivery"
+  //       ]
+  //     },
+  //     {
+  //       name: "Premium",
+  //       price: "$199",
+  //       features: [
+  //         "3 Logo Concepts",
+  //         "PNG, JPG & SVG Files",
+  //         "Brand Color Suggestions",
+  //         "Typography Suggestions",
+  //         "5 Revisions",
+  //         "5–7 Days Delivery"
+  //       ]
+  //     },
+  //     {
+  //       name: "Unlimited",
+  //       price: "$399+",
+  //       features: [
+  //         "5+ Logo Concepts",
+  //         "Full Brand Color Palette",
+  //         "Typography & Icon Set",
+  //         "Source Files Included",
+  //         "Unlimited Revisions",
+  //         "Priority Support",
+  //         "7–10 Days Delivery"
+  //       ]
+  //     }
+  //   ]
+  // },
+// Shopify Store Development
+{
+  id: '10',
+  title: 'Shopify Store Development',
+  description: 'Fast, conversion-focused Shopify stores — from theme setup to fully custom builds, ready to sell from day one.',
+  icon: 'ShoppingCart',
+  slug: 'shopify',
+  image: '/services/shopify001.jpg',
+  packages: [
+    {
+      name: "Basic",
+      price: "$299",
+      features: [
+        "Shopify Store Setup",
+        "Premium Theme Installation & Customization",
+        "Up to 20 Products Uploaded",
+        "Responsive Design (Mobile Friendly)",
+        "Payment Gateway & Shipping Setup",
+        "Basic SEO Setup",
+        "5–7 Days Delivery",
+        "2 Revisions"
+      ]
+    },
+    {
+      name: "Premium",
+      price: "$699",
+      features: [
+        "Custom-Styled Shopify Store",
+        "Up to 100 Products Uploaded",
+        "Advanced UI/UX Design",
+        "Collections, Filters & Search Setup",
+        "Essential Apps Setup (Reviews, Email, Upsell)",
+        "Abandoned Cart & Email Flow Setup",
+        "Analytics & Meta Pixel Integration",
+        "Speed & SEO Optimization",
+        "10–14 Days Delivery",
+        "4 Revisions"
+      ]
+    },
+    {
+      name: "Unlimited",
+      price: "$1499+",
+      features: [
+        "Fully Custom Shopify Theme (Liquid)",
+        "Unlimited Products & Collections",
+        "Custom Sections & Product Page Design",
+        "Store Migration (WooCommerce, Wix, etc.)",
+        "Custom App & API Integrations",
+        "Multi-Currency & Multi-Language Setup",
+        "Conversion Rate Optimization",
+        "Advanced SEO & Performance Tuning",
+        "Priority Support",
+        "Unlimited Revisions"
+      ]
+    }
+  ]
+},
+// Amazon FBA Consultation
   {
     id: '8',
     title: 'Amazon FBA Consultation',
     description: 'Expert guidance to launch, optimize, and scale your Amazon FBA business for maximum profit.',
     icon: 'ShoppingCart',
     slug: 'amazon-fba-consultation',
-      image: '/services/amazon.jpg',
+      image: '/services/amazon001.jpg',
     packages: [
       {
         name: "Basic",
@@ -430,14 +488,14 @@ export const SERVICES = [
       }
     ]
   },
-
+// Landing Page Design
   {
     id: '9',
     title: 'Landing Page Design',
     description: 'High-converting, visually appealing landing pages designed to capture leads and drive sales.',
     icon: 'Window',
     slug: 'landing-page',
-      image: '/services/sales-growth.jpg',
+      image: '/services/sales-growth001.jpg',
     packages: [
       {
         name: "Basic",

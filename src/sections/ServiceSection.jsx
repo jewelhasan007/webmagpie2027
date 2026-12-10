@@ -1,5 +1,3 @@
-
-import { motion } from 'motion/react';
 import {
   Code2,
   ShoppingBag,
@@ -18,6 +16,13 @@ import {
 
 import { SERVICES } from '../constants';
 import { Link } from 'react-router-dom';
+
+/* ─────────────────────────────────────────────
+   DESIGN TOKENS (shared with Navbar, Contact, Pricing, About, FAQ)
+   page   #f0f0ee    ink   #1c1c1c    panel #141414    body #555
+   Scale: text-sm / text-base for UI, text-3xl–4xl for section titles.
+   Spacing: standard Tailwind steps (4 / 6 / 8 / 12).
+───────────────────────────────────────────── */
 
 const iconMap = {
   Code2,
@@ -39,247 +44,75 @@ const ServiceSection = () => {
   return (
     <section
       id="services"
-      className="py-24 px-6 bg-[#162660] relative overflow-hidden"
+      className="bg-[#f0f0ee] text-[#1c1c1c] px-4 md:px-6 py-12"
     >
-      {/* Background glow */}
-      <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#D0E6FD]/10 blur-[120px] rounded-full pointer-events-none" />
-
-      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#D0E6FD]/5 blur-[120px] rounded-full pointer-events-none" />
-
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto">
 
         {/* Section Header */}
-        <div className="text-center mb-16">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{
-              opacity: 1,
-              y: 0,
-            }}
-            viewport={{ once: true }}
-            transition={{
-              delay: 0.1,
-            }}
-            className="text-4xl md:text-5xl font-display font-bold mt-4 mb-6 text-white"
-          >
-            Solutions Tailored For Your{' '}
-            <span className="text-[#D0E6FD]">
-              Growth
-            </span>
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{
-              opacity: 1,
-              y: 0,
-            }}
-            viewport={{ once: true }}
-            transition={{
-              delay: 0.2,
-            }}
-            className="text-white/60 max-w-2xl mx-auto text-lg"
-          >
-            We offer a comprehensive suite of digital services
-            to help your business thrive in the modern landscape.
-          </motion.p>
-        </div>
+        <header className="mb-10">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight leading-[1.1]">
+            Solutions tailored for your growth
+          </h2>
+          <p className="mt-4 max-w-lg text-base leading-relaxed text-[#555]">
+            We offer a comprehensive suite of digital services to help your business thrive in the
+            modern landscape.
+          </p>
+        </header>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
-
-          {SERVICES.map((service, index) => {
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+          {SERVICES.map((service) => {
             const Icon = iconMap[service.icon];
 
             // Prevent rendering if an invalid icon name is used
             if (!Icon) return null;
 
             return (
-              <motion.div
+              <Link
                 key={service.id}
-                initial={{
-                  opacity: 0,
-                  y: 24,
-                }}
-                whileInView={{
-                  opacity: 1,
-                  y: 0,
-                }}
-                viewport={{
-                  once: true,
-                }}
-                transition={{
-                  delay: index * 0.06,
-                  duration: 0.5,
-                }}
-                whileHover={{
-                  y: -6,
-                }}
+                to={`/services/${service.slug}`}
+                className="group relative block h-60 rounded-2xl overflow-hidden bg-[#141414] transition-shadow duration-300 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
               >
-                <Link
-                  to={`/services/${service.slug}`}
-                  className="
-                    relative
-                    h-64
-                    rounded-2xl
-                    overflow-hidden
-                    group
-                    cursor-pointer
-                    block
-                    shadow-[0_8px_30px_rgb(0,0,0,0.25)]
-                    hover:shadow-[0_20px_50px_rgb(0,0,0,0.45)]
-                    active:shadow-[0_20px_50px_rgb(0,0,0,0.45)]
-                    transition-shadow
-                    duration-500
-                  "
-                >
-
-                  {/* Service Image */}
-                  {service.image && (
-                    <img
-                      src={service.image}
-                      alt={service.title}
-                      className={`
-                        absolute
-                        inset-0
-                        w-full
-                        h-full
-                        scale-100
-                        group-hover:scale-110
-                        group-hover:brightness-[0.4]
-                        group-active:scale-110
-                        group-active:brightness-[0.4]
-                        transition-all
-                        duration-700
-                        ease-out
-                        ${
-                          service.icon === 'ShoppingBag'
-                            ? 'object-contain'
-                            : 'object-cover'
-                        }
-                      `}
-                    />
-                  )}
-
-                  {/* Bottom Gradient */}
-                  <div
-                    className="
-                      absolute
-                      inset-0
-                      bg-gradient-to-t
-                      from-black/85
-                      via-black/30
-                      to-transparent
-                      md:from-black/80
-                      md:via-black/10
-                    "
+                {/* Service Image */}
+                {service.image && (
+                  <img
+                    src={service.image}
+                    alt=""
+                    className={`
+                      absolute inset-0 w-full h-full
+                      transition-all duration-500 ease-out
+                      group-hover:scale-105 group-hover:brightness-50
+                      group-focus-visible:brightness-50
+                      motion-reduce:transition-none motion-reduce:group-hover:scale-100
+                      ${service.icon === 'ShoppingBag' ? 'object-contain' : 'object-cover'}
+                    `}
                   />
+                )}
 
-                  {/* Glass Edge */}
-                  <div
-                    className="
-                      absolute
-                      inset-0
-                      rounded-2xl
-                      ring-1
-                      ring-white/10
-                      group-hover:ring-white/25
-                      group-active:ring-white/25
-                      transition-all
-                      duration-500
-                    "
-                  />
+                {/* Bottom gradient */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
 
-                  {/* Content */}
-                  <div
-                    className="
-                      relative
-                      z-10
-                      h-full
-                      flex
-                      flex-col
-                      justify-end
-                      p-5
-                    "
-                  >
+                {/* Content */}
+                <div className="relative z-10 h-full flex flex-col justify-end p-4 md:p-5">
 
-                    {/* Icon */}
-                    <div
-                      className="
-                        w-9
-                        h-9
-                        rounded-full
-                        bg-white/10
-                        backdrop-blur-md
-                        flex
-                        items-center
-                        justify-center
-                        mb-3
-                        group-hover:bg-[#D0E6FD]
-                        group-active:bg-[#D0E6FD]
-                        transition-colors
-                        duration-300
-                      "
-                    >
-                      <Icon
-                        size={16}
-                        className="
-                          text-white
-                          group-hover:text-[#162660]
-                          group-active:text-[#162660]
-                          transition-colors
-                          duration-300
-                        "
-                      />
-                    </div>
-
-                    {/* Title */}
-                    <h3
-                      className="
-                        text-base
-                        font-semibold
-                        text-white
-                        tracking-tight
-                        leading-snug
-                        group-hover:text-[#D0E6FD]
-                        transition-colors
-                        duration-300
-                      "
-                    >
-                      {service.title}
-                    </h3>
-
-                    {/* Description */}
-                    <p
-                      className="
-                        hidden
-                        md:block
-                        text-white/70
-                        text-xs
-                        leading-relaxed
-                        mt-0
-                        max-h-0
-                        opacity-0
-                        overflow-hidden
-                        line-clamp-3
-                        group-hover:max-h-24
-                        group-hover:opacity-100
-                        group-hover:mt-2
-                        transition-all
-                        duration-500
-                        ease-out
-                      "
-                    >
-                      {service.description}
-                    </p>
-
+                  {/* Icon */}
+                  <div className="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center mb-3 text-white transition-colors duration-300 group-hover:bg-white group-hover:text-black group-focus-visible:bg-white group-focus-visible:text-black">
+                    <Icon size={16} />
                   </div>
 
-                </Link>
-              </motion.div>
+                  {/* Title */}
+                  <h3 className="text-base font-semibold text-white tracking-tight leading-snug">
+                    {service.title}
+                  </h3>
+
+                  {/* Description (reveals on hover / keyboard focus, md and up) */}
+                  <p className="hidden md:block text-white/75 text-sm leading-relaxed max-h-0 opacity-0 overflow-hidden line-clamp-3 mt-0 transition-all duration-300 ease-out group-hover:max-h-24 group-hover:opacity-100 group-hover:mt-2 group-focus-visible:max-h-24 group-focus-visible:opacity-100 group-focus-visible:mt-2">
+                    {service.description}
+                  </p>
+                </div>
+              </Link>
             );
           })}
-
         </div>
 
       </div>
