@@ -62,7 +62,7 @@ export const SERVICES = [
     description: 'Custom online stores designed to convert visitors into loyal customers with seamless checkout experiences.',
     icon: 'ShoppingBag',
     slug: 'ecommerce',
-    image: '/services/ecommerce001.jpg',
+    image: '/services/ecommerce001.png',
     packages: [
       {
         name: "Basic",
@@ -390,7 +390,7 @@ export const SERVICES = [
   description: 'Fast, conversion-focused Shopify stores — from theme setup to fully custom builds, ready to sell from day one.',
   icon: 'ShoppingCart',
   slug: 'shopify',
-  image: '/services/shopify001.jpg',
+  image: '/services/shopify001.png',
   packages: [
     {
       name: "Basic",

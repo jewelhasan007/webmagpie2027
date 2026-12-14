@@ -16,13 +16,13 @@ const Home = () => {
     return (
         <div className=" text-white font-sans">
             <Hero />
-            <ClientLogos></ClientLogos>
-            <NextHero></NextHero>
-            <FeaturedWork></FeaturedWork>
             <OurServices></OurServices>
+            {/* <NextHero></NextHero> */}
+            <FeaturedWork></FeaturedWork>
             <ServicesMarquee></ServicesMarquee>
             <LegacySection></LegacySection>
             <WhatsNew></WhatsNew>
+            <ClientLogos></ClientLogos>
             <SnakeText></SnakeText>
         </div>
     );
