@@ -7,13 +7,15 @@ import {
   ChevronDown,
   Phone,
   ArrowRight,
-  TrendingUp,
   Palette,
   Globe,
   Layout,
-
   Smartphone,
+  Sigma,
+  TrendingUp,
   ShoppingCart,
+  ShoppingBag,
+  Package,
 } from 'lucide-react';
 import { cn } from '../lib/utils';
 
@@ -57,36 +59,241 @@ const usePathname = () => {
 /* ─────────────────────────────────────────────
    Menu data (same structure as your original Navbar)
 ───────────────────────────────────────────── */
+// export const navLinks = [
+//   { name: 'Home', path: '/' },
+//   {
+//     name: 'Services',
+//     path: '/services',
+//     megaMenu: true,
+//     groups: [
+//       {
+//         title: 'Strategy & Growth',
+//         items: [
+//           { name: 'Digital Marketing', path: '/services/seo-marketing', icon: TrendingUp, desc: 'Data-driven campaigns that drive traffic' },
+//           { name: 'Brand Strategy', path: '/services/branding', icon: Palette, desc: 'Positioning and identity that stand out' },
+//         ],
+//       },
+//       {
+//         title: 'Web & Design',
+//         items: [
+//           { name: 'Website Design', path: '/services/web-development', icon: Globe, desc: 'Custom sites built to convert' },
+//           { name: 'Landing Page Design', path: '/services/landing-page', icon: Layout, desc: 'High-converting pages for your campaigns' },
+//           { name: 'UI/UX Design', path: '/services/ui-ux-design', icon: Globe, desc: 'Intuitive interfaces users love' },
+//         ],
+//       },
+//       {
+//         title: 'Support & Scaling',
+//         items: [
+//           { name: 'Mobile Apps', path: '/services/mobile-apps', icon: Smartphone, desc: 'Native and cross-platform app builds' },
+//           { name: 'E-commerce', path: '/services/ecommerce', icon: ShoppingCart, desc: 'Online stores that sell around the clock' },
+//         ],
+//       },
+//     ],
+//     cta: {
+//       heading: 'Need Help Choosing a Service?',
+//       sub: 'Talk with our expert team and get a free consultation.',
+//       label: 'Schedule A Call',
+//       path: '/contact',
+//     },
+//   },
+//   {
+//     name: 'Why WebMagpie',
+//     path: '/why',
+//     megaMenu: true,
+//     layout: 'two-col',
+//     heading: 'Why WebMagpie',
+//     description:
+//       "We help businesses grow online through strategic web design and digital marketing. Whether you need a new website or a full rebrand, we're here to guide the process.",
+//     links: [
+//       { name: 'About Us', path: '/about', desc: 'Meet the team behind WebMagpie' },
+//       { name: 'Case Studies', path: '/portfolio', desc: 'Real results from real clients' },
+//     ],
+//     cta: {
+//       heading: 'Ready To Take The First Step?',
+//       sub: 'Contact us today to schedule a free consultation.',
+//       label: 'Schedule A Call',
+//       path: '/contact',
+//     },
+//   },
+//   {
+//     name: 'How & Who We Help',
+//     path: '/how',
+//     megaMenu: true,
+//     layout: 'split-two-col',
+//     groups: [
+//       {
+//         title: 'How We Help',
+//         items: [
+//           { name: 'Marketing', path: '/how/marketing', desc: 'Get found by the right audience' },
+//           { name: 'Website Development', path: '/how/build-website', desc: 'Launch a site built to perform' },
+//           { name: 'Convertion Optimization', path: '/how/convert-leads', desc: 'Turn visitors into paying customers' },
+//           { name: 'Support & Maintenance', path: '/how/website-support', desc: 'Keep your site fast and secure' },
+//         ],
+//       },
+//       {
+//         title: 'Who We Help',
+//         items: [
+//           { name: 'B2B Organizations', path: '/who/b2b', desc: 'Scalable solutions for growing companies' },
+//           { name: 'Small Business', path: '/who/small-business', desc: 'Affordable growth for local businesses' },
+//         ],
+//       },
+//     ],
+//     cta: {
+//       heading: 'Not Sure Where To Start?',
+//       sub: "Tell us about your goals and we'll map out the right plan for you.",
+//       label: 'Schedule A Call',
+//       path: '/contact',
+//     },
+//   },
+//   {
+//     name: 'Resources',
+//     path: '/portfolio',
+//     megaMenu: true,
+//     layout: 'two-col',
+//     heading: 'Resources',
+//     description:
+//       'Stay informed with the latest insights, success stories, and industry news from the WebMagpie team.',
+//     links: [
+//       { name: 'Blogs', path: '/blog', desc: 'Tips, trends, and industry insights' },
+//       { name: 'Case Studies', path: '/portfolio', desc: "See how we've helped clients grow" },
+//       { name: 'News', path: '/resources/news', desc: 'Latest updates from WebMagpie' },
+//     ],
+//     cta: {
+//       heading: 'Want Fresh Insights?',
+//       sub: 'Subscribe to our newsletter and never miss an update.',
+//       label: 'Subscribe Now',
+//       path: '/contact',
+//     },
+//   },
+//   {
+//     name: 'Pricing',
+//     path: '/pricing',
+//     megaMenu: true,
+//     layout: 'two-col',
+//     heading: 'Pricing Packages',
+//     description:
+//       'Transparent, value-focused plans for every stage of growth. Jump straight to pricing for the service you need.',
+//     links: [
+//       { name: 'Web Development', path: '/pricing#web-development', desc: 'From 3-page builds to full-stack platforms' },
+//       { name: 'Search Engine Optimisation', path: '/pricing#seo', desc: 'Rankings, traffic, and technical SEO' },
+//       { name: 'Digital Marketing & PPC', path: '/pricing#digital-marketing-ppc', desc: 'Paid campaigns across every channel' },
+//       { name: 'UI/UX & Branding', path: '/pricing#ui-ux-branding', desc: 'Identity systems and product design' },
+//     ],
+//     cta: {
+//       heading: 'Need A Custom Quote?',
+//       sub: "Every business is different — let's scope a plan around your goals.",
+//       label: 'Get A Quote',
+//       path: '/contact',
+//     },
+//   },
+//   {
+//     name: 'FAQs',
+//     path: '/faq',
+//     megaMenu: false,
+//     layout: 'two-col',
+//     heading: 'Frequently Asked Questions',
+//     description:
+//       "Answers to the questions we hear most — organized by service so you can jump straight to what you're curious about.",
+//     links: [
+//       { name: 'Web Development', path: '/faq#web-development', desc: 'Timelines, tech stack, and maintenance' },
+//       { name: 'Search Engine Optimisation', path: '/faq#seo', desc: "Results, rankings, and what's included" },
+//       { name: 'Digital Marketing & PPC', path: '/faq#digital-marketing-ppc', desc: 'Platforms, budgets, and optimization' },
+//       { name: 'Working With Us', path: '/faq#working-with-us', desc: 'Our process, pricing, and getting started' },
+//     ],
+//     cta: {
+//       heading: "Can't Find Your Answer?",
+//       sub: 'Reach out directly and our team will get back to you fast.',
+//       label: 'Contact Us',
+//       path: '/contact',
+//     },
+//   },
+//   { name: 'Contact', path: '/contact' },
+// ];
+
 export const navLinks = [
   { name: 'Home', path: '/' },
+
   {
     name: 'Services',
     path: '/services',
     megaMenu: true,
     groups: [
-      {
-        title: 'Strategy & Growth',
-        items: [
-          { name: 'Digital Marketing', path: '/services/seo-marketing', icon: TrendingUp, desc: 'Data-driven campaigns that drive traffic' },
-          { name: 'Brand Strategy', path: '/services/branding', icon: Palette, desc: 'Positioning and identity that stand out' },
-        ],
-      },
+      // 1. Web & Design
       {
         title: 'Web & Design',
         items: [
-          { name: 'Website Design', path: '/services/web-development', icon: Globe, desc: 'Custom sites built to convert' },
-          { name: 'Landing Page Design', path: '/services/landing-page', icon: Layout, desc: 'High-converting pages for your campaigns' },
-          { name: 'UI/UX Design', path: '/services/ui-ux-design', icon: Globe, desc: 'Intuitive interfaces users love' },
+          {
+            name: 'Website Design & Development',
+            path: '/services/web-development',
+            icon: Globe,
+            desc: 'Custom sites built to convert',
+          },
+          {
+            name: 'Landing Page Design',
+            path: '/services/landing-page',
+            icon: Layout,
+            desc: 'High-converting pages for your campaigns',
+          },
+          {
+            name: 'UI/UX Design',
+            path: '/services/ui-ux-design',
+            icon: Sigma,
+            desc: 'Intuitive interfaces users love',
+          },
+          {
+            name: 'Mobile Apps',
+            path: '/services/mobile-apps',
+            icon: Smartphone,
+            desc: 'Native and cross-platform app builds',
+          },
         ],
       },
+
+      // 2. Strategy & Growth
       {
-        title: 'Support & Scaling',
+        title: 'Strategy & Growth',
         items: [
-          { name: 'Mobile Apps', path: '/services/mobile-apps', icon: Smartphone, desc: 'Native and cross-platform app builds' },
-          { name: 'E-commerce', path: '/services/ecommerce', icon: ShoppingCart, desc: 'Online stores that sell around the clock' },
+          {
+            name: 'Digital Marketing',
+            path: '/services/seo-marketing',
+            icon: TrendingUp,
+            desc: 'Data-driven campaigns that drive traffic',
+          },
+          {
+            name: 'Brand Strategy',
+            path: '/services/branding',
+            icon: Palette,
+            desc: 'Positioning and identity that stand out',
+          },
+        ],
+      },
+
+      // 3. E-commerce & Marketplace Solutions
+      {
+        title: 'E-commerce & Marketplace Solutions',
+        items: [
+          {
+            name: 'E-commerce',
+            path: '/services/ecommerce',
+            icon: ShoppingCart,
+            desc: 'Online stores that sell around the clock',
+          },
+          {
+            name: 'Shopify Store Setup',
+            path: '/services/shopify-store-setup',
+            icon: ShoppingBag,
+            desc: 'Custom Shopify stores built to sell',
+          },
+          {
+            name: 'Amazon FBA Consultation',
+            path: '/services/amazon-fba-consultation',
+            icon: Package,
+            desc: 'Expert guidance for launching and scaling Amazon businesses',
+          },
         ],
       },
     ],
+
     cta: {
       heading: 'Need Help Choosing a Service?',
       sub: 'Talk with our expert team and get a free consultation.',
@@ -94,6 +301,8 @@ export const navLinks = [
       path: '/contact',
     },
   },
+
+  // Why WebMagpie
   {
     name: 'Why WebMagpie',
     path: '/why',
@@ -103,8 +312,16 @@ export const navLinks = [
     description:
       "We help businesses grow online through strategic web design and digital marketing. Whether you need a new website or a full rebrand, we're here to guide the process.",
     links: [
-      { name: 'About Us', path: '/about', desc: 'Meet the team behind WebMagpie' },
-      { name: 'Case Studies', path: '/portfolio', desc: 'Real results from real clients' },
+      {
+        name: 'About Us',
+        path: '/about',
+        desc: 'Meet the team behind WebMagpie',
+      },
+      {
+        name: 'Case Studies',
+        path: '/portfolio',
+        desc: 'Real results from real clients',
+      },
     ],
     cta: {
       heading: 'Ready To Take The First Step?',
@@ -113,26 +330,58 @@ export const navLinks = [
       path: '/contact',
     },
   },
+
+  // How & Who We Help
   {
     name: 'How & Who We Help',
     path: '/how',
     megaMenu: true,
     layout: 'split-two-col',
+     description:
+      "We help businesses grow online through strategic web design and digital marketing. Whether you need a new website or a full rebrand, we're here to guide the process.",
     groups: [
       {
         title: 'How We Help',
+        description:
+          "We help businesses grow online through strategic web design and digital marketing. Whether you need a new website or a full rebrand, we're here to guide the process.",
         items: [
-          { name: 'Marketing', path: '/how/marketing', desc: 'Get found by the right audience' },
-          { name: 'Website Development', path: '/how/build-website', desc: 'Launch a site built to perform' },
-          { name: 'Convertion Optimization', path: '/how/convert-leads', desc: 'Turn visitors into paying customers' },
-          { name: 'Support & Maintenance', path: '/how/website-support', desc: 'Keep your site fast and secure' },
+          {
+            name: 'Marketing',
+            path: '/how/marketing',
+            desc: 'Get found by the right audience',
+          },
+          {
+            name: 'Website Development',
+            path: '/how/build-website',
+            desc: 'Launch a site built to perform',
+          },
+          {
+            name: 'Conversion Optimization',
+            path: '/how/convert-leads',
+            desc: 'Turn visitors into paying customers',
+          },
+          {
+            name: 'Support & Maintenance',
+            path: '/how/website-support',
+            desc: 'Keep your site fast and secure',
+          },
         ],
       },
       {
         title: 'Who We Help',
+        description:
+          "We help businesses grow online through strategic web design and digital marketing. Whether you need a new website or a full rebrand, we're here to guide the process.",
         items: [
-          { name: 'B2B Organizations', path: '/who/b2b', desc: 'Scalable solutions for growing companies' },
-          { name: 'Small Business', path: '/who/small-business', desc: 'Affordable growth for local businesses' },
+          {
+            name: 'B2B Organizations',
+            path: '/who/b2b',
+            desc: 'Scalable solutions for growing companies',
+          },
+          {
+            name: 'Small Business',
+            path: '/who/small-business',
+            desc: 'Affordable growth for local businesses',
+          },
         ],
       },
     ],
@@ -143,6 +392,8 @@ export const navLinks = [
       path: '/contact',
     },
   },
+
+  // Resources
   {
     name: 'Resources',
     path: '/portfolio',
@@ -152,9 +403,21 @@ export const navLinks = [
     description:
       'Stay informed with the latest insights, success stories, and industry news from the WebMagpie team.',
     links: [
-      { name: 'Blogs', path: '/blog', desc: 'Tips, trends, and industry insights' },
-      { name: 'Case Studies', path: '/portfolio', desc: "See how we've helped clients grow" },
-      { name: 'News', path: '/resources/news', desc: 'Latest updates from WebMagpie' },
+      {
+        name: 'Blogs',
+        path: '/blog',
+        desc: 'Tips, trends, and industry insights',
+      },
+      {
+        name: 'Case Studies',
+        path: '/portfolio',
+        desc: "See how we've helped clients grow",
+      },
+      {
+        name: 'News',
+        path: '/resources/news',
+        desc: 'Latest updates from WebMagpie',
+      },
     ],
     cta: {
       heading: 'Want Fresh Insights?',
@@ -163,6 +426,8 @@ export const navLinks = [
       path: '/contact',
     },
   },
+
+  // Pricing
   {
     name: 'Pricing',
     path: '/pricing',
@@ -172,10 +437,26 @@ export const navLinks = [
     description:
       'Transparent, value-focused plans for every stage of growth. Jump straight to pricing for the service you need.',
     links: [
-      { name: 'Web Development', path: '/pricing#web-development', desc: 'From 3-page builds to full-stack platforms' },
-      { name: 'Search Engine Optimisation', path: '/pricing#seo', desc: 'Rankings, traffic, and technical SEO' },
-      { name: 'Digital Marketing & PPC', path: '/pricing#digital-marketing-ppc', desc: 'Paid campaigns across every channel' },
-      { name: 'UI/UX & Branding', path: '/pricing#ui-ux-branding', desc: 'Identity systems and product design' },
+      {
+        name: 'Web Development',
+        path: '/pricing#web-development',
+        desc: 'From 3-page builds to full-stack platforms',
+      },
+      {
+        name: 'Search Engine Optimisation',
+        path: '/pricing#seo',
+        desc: 'Rankings, traffic, and technical SEO',
+      },
+      {
+        name: 'Digital Marketing & PPC',
+        path: '/pricing#digital-marketing-ppc',
+        desc: 'Paid campaigns across every channel',
+      },
+      {
+        name: 'UI/UX & Branding',
+        path: '/pricing#ui-ux-branding',
+        desc: 'Identity systems and product design',
+      },
     ],
     cta: {
       heading: 'Need A Custom Quote?',
@@ -184,6 +465,8 @@ export const navLinks = [
       path: '/contact',
     },
   },
+
+  // FAQs
   {
     name: 'FAQs',
     path: '/faq',
@@ -193,10 +476,26 @@ export const navLinks = [
     description:
       "Answers to the questions we hear most — organized by service so you can jump straight to what you're curious about.",
     links: [
-      { name: 'Web Development', path: '/faq#web-development', desc: 'Timelines, tech stack, and maintenance' },
-      { name: 'Search Engine Optimisation', path: '/faq#seo', desc: "Results, rankings, and what's included" },
-      { name: 'Digital Marketing & PPC', path: '/faq#digital-marketing-ppc', desc: 'Platforms, budgets, and optimization' },
-      { name: 'Working With Us', path: '/faq#working-with-us', desc: 'Our process, pricing, and getting started' },
+      {
+        name: 'Web Development',
+        path: '/faq#web-development',
+        desc: 'Timelines, tech stack, and maintenance',
+      },
+      {
+        name: 'Search Engine Optimisation',
+        path: '/faq#seo',
+        desc: "Results, rankings, and what's included",
+      },
+      {
+        name: 'Digital Marketing & PPC',
+        path: '/faq#digital-marketing-ppc',
+        desc: 'Platforms, budgets, and optimization',
+      },
+      {
+        name: 'Working With Us',
+        path: '/faq#working-with-us',
+        desc: 'Our process, pricing, and getting started',
+      },
     ],
     cta: {
       heading: "Can't Find Your Answer?",
@@ -205,8 +504,10 @@ export const navLinks = [
       path: '/contact',
     },
   },
+
   { name: 'Contact', path: '/contact' },
 ];
+
 
 const brandTitles = [
   'E-Commerce Product Research',
@@ -221,9 +522,9 @@ const brandTitles = [
    Desktop Mega Menu — Services (3 groups + CTA bar)
 ───────────────────────────────────────────── */
 const ServicesMegaMenu = ({ link, isActive }) => (
-  <div className="bg-white border border-gray-200 shadow-2xl rounded-2xl overflow-hidden w-[780px] max-w-[calc(100vw-48px)] text-left">
-    <div className="p-8">
-      <div className="grid grid-cols-3 gap-10">
+  <div className="bg-white border border-gray-200 shadow-2xl rounded-2xl overflow-hidden w-[1120px] max-w-[calc(100vw-48px)] text-left">
+    <div className="p-8 xl:p-10">
+      <div className="grid grid-cols-3 gap-8 xl:gap-12">
         {link.groups.map((group, i) => (
           <div key={i}>
             <h4 className="text-[#1c1c1c] font-semibold text-xs uppercase tracking-widest mb-4 whitespace-nowrap">
@@ -288,7 +589,7 @@ const ServicesMegaMenu = ({ link, isActive }) => (
    Desktop Mega Menu — How & Who We Help (split 2-col + CTA bar)
 ───────────────────────────────────────────── */
 const HowWhoMegaMenu = ({ link, isActive }) => (
-  <div className="bg-white border border-gray-200 shadow-2xl rounded-2xl overflow-hidden w-[560px] max-w-[calc(100vw-48px)] text-left">
+  <div className="bg-white border border-gray-200 shadow-2xl rounded-2xl overflow-hidden w-[720px] max-w-[calc(100vw-48px)] text-left">
     <div className="p-8">
       <div className="grid grid-cols-2 gap-10">
         {link.groups.map((group, i) => (
@@ -340,7 +641,7 @@ const HowWhoMegaMenu = ({ link, isActive }) => (
    Desktop Mega Menu — Two-col (text + links | dark CTA card)
 ───────────────────────────────────────────── */
 const TwoColMegaMenu = ({ link, isActive }) => (
-  <div className="bg-white border border-gray-200 shadow-2xl rounded-2xl overflow-hidden w-[600px] max-w-[calc(100vw-48px)] text-left">
+  <div className="bg-white border border-gray-200 shadow-2xl rounded-2xl overflow-hidden w-[760px] max-w-[calc(100vw-48px)] text-left">
     <div className="grid grid-cols-2">
       <div className="p-8 bg-white">
         <h3 className="text-[#1c1c1c] font-bold text-base mb-3">{link.heading}</h3>
@@ -552,7 +853,7 @@ const Navbar6 = () => {
 
   // keep wide panels inside the viewport
   const panelAlign = (index) =>
-    index <= 1 ? 'left-0' : index >= 4 ? 'right-0' : 'left-1/2 -translate-x-1/2';
+    index === 1 ? 'left-1/2 -translate-x-1/2' : index === 0 ? 'left-0' : index >= 4 ? 'right-0' : 'left-1/2 -translate-x-1/2';
 
   return createPortal(
     <nav
@@ -563,7 +864,7 @@ const Navbar6 = () => {
     >
       <div
         className={cn(
-          'mx-auto flex items-center justify-between flex-nowrap gap-4 transition-all duration-300 backdrop-blur-xl',
+          'relative mx-auto flex items-center justify-between flex-nowrap gap-4 transition-all duration-300 backdrop-blur-xl',
           scrolled
             ? 'max-w-none h-[68px] px-4 lg:px-[50px] rounded-b-3xl bg-[rgba(20,20,20,0.72)] shadow-[0_6px_24px_rgba(0,0,0,0.25)] border-b border-white/10'
             : 'max-w-none h-16 lg:h-20 px-4 lg:px-[50px] rounded-b-3xl bg-[rgba(240,240,238,0.75)] shadow-[0_8px_30px_rgba(0,0,0,0.12)]'
@@ -618,9 +919,12 @@ const Navbar6 = () => {
         </Link>
 
         {/* ── DESKTOP MENU ── */}
-        <div className="hidden lg:flex items-center gap-4 xl:gap-7 flex-nowrap">
+        <div className="hidden lg:flex h-full items-center gap-4 xl:gap-7 flex-nowrap">
           {navLinks.map((link, index) => (
-            <div key={link.name} className="relative group flex-shrink-0">
+            <div
+              key={link.name}
+              className={cn('group flex-shrink-0 h-full flex items-center', index !== 1 && 'relative')}
+            >
               {link.megaMenu ? (
                 <>
                   <button

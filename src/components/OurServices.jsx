@@ -182,7 +182,7 @@ const OurServices = () => {
 
         {/* ── Footer row ── */}
         <div className="mt-5 flex flex-wrap items-center justify-between gap-3 text-xs text-black/50">
-          <span>Hover or tap to explore</span>
+          <span></span>
           <Link
             to="/services"
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1c1c1c] hover:gap-2.5 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black rounded"

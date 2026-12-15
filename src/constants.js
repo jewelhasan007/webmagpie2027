@@ -447,7 +447,7 @@ export const SERVICES = [
     description: 'Expert guidance to launch, optimize, and scale your Amazon FBA business for maximum profit.',
     icon: 'ShoppingCart',
     slug: 'amazon-fba-consultation',
-      image: '/services/amazon001.jpg',
+      image: '/services/amazon001.png',
     packages: [
       {
         name: "Basic",
@@ -795,7 +795,7 @@ export const TESTIMONIALS = [
     name: 'Jonathan Wright',
     role: 'CEO',
     company: 'TechFlow Solutions',
-    content: 'Nexus Digital transformed our online presence. Our conversion rate increased by 45% within the first three months of the new site launch.',
+    content: 'WebMagpie transformed our online presence. Our conversion rate increased by 45% within the first three months of the new site launch.',
     avatar: 'https://i.pravatar.cc/150?u=jonathan'
   },
   {

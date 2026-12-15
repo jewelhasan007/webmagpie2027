@@ -86,7 +86,7 @@ const About = () => {
           <div className="mb-8">
             <h2 className="text-3xl font-bold tracking-tight text-white">Our core values</h2>
             <p className="mt-2 max-w-lg text-base text-white/60">
-              The principles that guide everything we do at Nexus Digital.
+              The principles that guide everything we do at Web Magpie.
             </p>
           </div>
 

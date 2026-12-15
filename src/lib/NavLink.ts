@@ -12,6 +12,8 @@ import {
   Sigma,
   Smartphone,
   ShoppingCart,
+  ShoppingBag,
+  Package,
 } from 'lucide-react';
 
 export const navLinks = [
@@ -21,7 +23,37 @@ export const navLinks = [
     path: '/services',
     megaMenu: true,
     groups: [
+
       {
+        title: 'Web & Design',
+        items: [
+          {
+            name: 'Website Design & Development',
+            path: '/services/web-development',
+            icon: Globe,
+            desc: 'Custom sites built to convert',
+          },
+          {
+            name: 'Landing Page Design',
+            path: '/services/landing-page',
+            icon: Layout,
+            desc: 'High-converting pages for your campaigns',
+          },
+          {
+            name: 'UI/UX Design',
+            path: '/services/ui-ux-design',
+            icon: Sigma,
+            desc: 'Intuitive interfaces users love',
+          },
+            {
+            name: 'Mobile Apps',
+            path: '/services/mobile-apps',
+            icon: Smartphone,
+            desc: 'Native and cross-platform app builds',
+          },
+        ],
+      },
+            {
         title: 'Strategy & Growth',
         items: [
           {
@@ -39,43 +71,27 @@ export const navLinks = [
         ],
       },
       {
-        title: 'Web & Design',
+        title: 'E-commerce & Marketplace Solutions',
         items: [
-          {
-            name: 'Website Design',
-            path: '/services/web-development',
-            icon: Globe,
-            desc: 'Custom sites built to convert',
-          },
-          {
-            name: 'Landing Page Design',
-            path: '/services/landing-page',
-            icon: Layout,
-            desc: 'High-converting pages for your campaigns',
-          },
-          {
-            name: 'UI/UX Design',
-            path: '/services/ui-ux-design',
-            icon: Sigma,
-            desc: 'Intuitive interfaces users love',
-          },
-        ],
-      },
-      {
-        title: 'Support & Scaling',
-        items: [
-          {
-            name: 'Mobile Apps',
-            path: '/services/mobile-apps',
-            icon: Smartphone,
-            desc: 'Native and cross-platform app builds',
-          },
+        
           {
             name: 'E-commerce',
             path: '/services/ecommerce',
             icon: ShoppingCart,
             desc: 'Online stores that sell around the clock',
           },
+          {
+  name: 'Shopify Store Setup',
+  path: '/services/shopify-store-setup',
+  icon: ShoppingBag,
+  desc: 'Custom Shopify stores built to sell',
+},
+{
+  name: 'Amazon FBA Consultation',
+  path: '/services/amazon-fba-consultation',
+  icon: Package,
+  desc: 'Expert guidance for launching and scaling Amazon businesses',
+},
         ],
       },
     ],

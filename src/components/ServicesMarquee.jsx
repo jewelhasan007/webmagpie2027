@@ -52,7 +52,7 @@ export default function ServicesMarquee() {
             repeat: -1,
         });
 
-        // Pause on hover (Rise at Seven behavior)
+        // Pause on hover (WebMagpie behavior)
         // track.addEventListener("mouseenter", () => tween.pause());
         // track.addEventListener("mouseleave", () => tween.resume());
 

@@ -18,12 +18,12 @@ import { cn } from '../lib/utils';
 ───────────────────────────────────────────── */
 
 const socials = [
-  { name: 'X (Twitter)', Icon: FaXTwitter, href: '#' },
-  { name: 'LinkedIn', Icon: FaLinkedinIn, href: '#' },
-  { name: 'Facebook', Icon: FaFacebookF, href: '#' },
-  { name: 'Instagram', Icon: FaInstagram, href: '#' },
-  { name: 'YouTube', Icon: FaYoutube, href: '#' },
-  { name: 'GitHub', Icon: FaGithub, href: '#' },
+  { name: 'X (Twitter)', Icon: FaXTwitter, href: 'https://x.com/webmagpie' },
+  { name: 'LinkedIn', Icon: FaLinkedinIn, href: 'https://linkedin.com/company/webmagpie' },
+  { name: 'Facebook', Icon: FaFacebookF, href: 'https://facebook.com/webmagpie' },
+  { name: 'Instagram', Icon: FaInstagram, href: 'https://instagram.com/web_magpie' },
+  { name: 'YouTube', Icon: FaYoutube, href: 'https://youtube.com/webmagpie' },
+  { name: 'GitHub', Icon: FaGithub, href: 'https://github.com/webmagpie' },
 ];
 
 const companyLinks = [

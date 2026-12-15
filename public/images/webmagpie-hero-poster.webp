@@ -1,0 +1,50 @@
+import React from 'react';
+
+/* WebMagpie hero background.
+   Now: animated poster image (slow zoom + pan) — looks like a calm hero video,
+   loads fast, works on every phone.
+   Later: when you have the real MP4, set VIDEO_SRC below and it plays instead. */
+
+const VIDEO_SRC = ''; // e.g. '/videos/webmagpie-hero.mp4'
+const POSTER_SRC = '/images/webmagpie-hero-poster.webp';
+
+export default function HeroBackground() {
+  return (
+    <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
+      <style>{`
+        @keyframes heroDrift {
+          0% { transform: scale(1.08) translateX(0); }
+          50% { transform: scale(1.16) translateX(-1.5%); }
+          100% { transform: scale(1.08) translateX(0); }
+        }
+        .hero-drift { animation: heroDrift 24s ease-in-out infinite; }
+        @media (prefers-reduced-motion: reduce) {
+          .hero-drift { animation: none; }
+        }
+      `}</style>
+
+      {VIDEO_SRC ? (
+        <video
+          className="h-full w-full object-cover"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster={POSTER_SRC}
+        >
+          <source src={VIDEO_SRC} type="video/mp4" />
+        </video>
+      ) : (
+        <img
+          src={POSTER_SRC}
+          alt=""
+          className="hero-drift h-full w-full object-cover"
+        />
+      )}
+
+      {/* readability overlay: darker on the left where the headline sits */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#0b1226]/85 via-[#0b1226]/55 to-[#0b1226]/25" />
+    </div>
+  );
+}

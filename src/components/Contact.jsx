@@ -207,13 +207,13 @@ const Contact = () => {
               <div className="border-t border-black/10" />
             </dl>
 
-            <Link
+            {/* <Link
               to="/admin/messages"
               className="mt-6 inline-flex w-fit items-center gap-1.5 text-sm font-semibold hover:gap-2.5 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black rounded"
             >
               View all messages
               <ArrowUpRight size={15} />
-            </Link>
+            </Link> */}
           </aside>
 
           {/* RIGHT — the form */}
