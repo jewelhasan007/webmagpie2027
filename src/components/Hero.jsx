@@ -114,13 +114,13 @@ const Hero = () => {
           src={IMAGE_OPTIONS.existingHero}
           alt=""
           className="hero-drift absolute inset-0 h-full w-full object-cover"
-          style={{ opacity: showVideo ? 0 : 1, transition: 'opacity 1s ease', zIndex: showVideo ? 0 : 1 }}
+          style={{ opacity: showVideo ? 0 : 1, transition: 'opacity 1s ease', zIndex: showVideo ? 0 : 1, filter: 'blur(3px) brightness(0.85)', transform: 'scale(1.1)' }}
           onError={(e) => { e.currentTarget.src = IMAGE_OPTIONS.newWebp; }}
         />
         {YOUTUBE_ID ? (
           <div
             className="pointer-events-none absolute inset-0 overflow-hidden"
-            style={{ opacity: showVideo ? 1 : 0, transition: 'opacity 1s ease', zIndex: showVideo ? 1 : 0 }}
+            style={{ opacity: showVideo ? 1 : 0, transition: 'opacity 1s ease', zIndex: showVideo ? 1 : 0, filter: 'blur(3px) brightness(0.85)', transform: 'scale(1.1)' }}
           >
             <iframe
               src={youtubeEmbedSrc}
@@ -134,7 +134,7 @@ const Hero = () => {
         ) : (
           <video
             className="absolute inset-0 h-full w-full object-cover"
-            style={{ opacity: showVideo ? 1 : 0, transition: 'opacity 1s ease', zIndex: showVideo ? 1 : 0 }}
+            style={{ opacity: showVideo ? 1 : 0, transition: 'opacity 1s ease', zIndex: showVideo ? 1 : 0, filter: 'blur(3px) brightness(0.85)', transform: 'scale(1.1)' }}
             autoPlay
             muted
             loop
@@ -145,7 +145,7 @@ const Hero = () => {
             <source src={VIDEO_SRC} type="video/mp4" />
           </video>
         )}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/25 to-black/70" style={{ zIndex: 2 }} />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/70" style={{ zIndex: 2 }} />
         {/* slide dots: left dot = image, right dot = video */}
         <div className="absolute bottom-6 left-1/2 flex -translate-x-1/2 gap-2" style={{ zIndex: 3 }}>
           <span style={{ width: 8, height: 8, borderRadius: 9999, background: showVideo ? 'rgba(255,255,255,.4)' : '#f5c518' }} />
@@ -155,14 +155,14 @@ const Hero = () => {
 
       {/* CONTENT */}
       <motion.div
-        className="relative z-10 flex min-h-screen flex-col items-center justify-center px-4 pt-28 pb-16 text-center sm:px-6 md:px-10 lg:pt-32"
+        className="relative z-10 flex min-h-screen flex-col items-center justify-center px-4 pt-28 pb-16 text-center sm:px-6 md:px-10 lg:pt-32 [text-shadow:0_2px_18px_rgba(0,0,0,0.65)]"
         style={reduceMotion ? undefined : { y: contentY, opacity: contentOpacity }}
       >
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-6 max-w-[900px] text-[2.2rem] leading-[1.05] font-medium tracking-tight text-white sm:text-[3rem] md:text-[3.8rem] lg:text-[5.5rem]"
+          className="mt-6 max-w-[900px] text-[2.2rem] leading-[1.05] font-medium tracking-tight text-white sm:text-[3rem] md:text-[3.8rem] lg:text-[6rem]"
         >
           We{' '}
           <span className="inline-grid overflow-hidden align-bottom">
