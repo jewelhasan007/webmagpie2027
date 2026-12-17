@@ -123,7 +123,7 @@ export const SERVICES = [
     description: 'Data-driven strategies to boost your online visibility and drive organic growth through search engines.',
     icon: 'TrendingUp',
     slug: 'seo-marketing',
-    image: '/services/seo001.jpg',
+    image: '/services/seo001.png',
     packages: [
       {
         name: "Basic",

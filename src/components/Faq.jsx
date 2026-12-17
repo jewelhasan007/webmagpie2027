@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
 import { cn } from '../lib/utils';
+import Seo from './Seo';
 
 /* ─────────────────────────────────────────────
    DESIGN TOKENS (shared with Navbar, Contact, Pricing, About)
@@ -213,6 +214,7 @@ const Faq = () => {
 
   return (
     <section className="bg-[#f0f0ee] text-[#1c1c1c] min-h-screen pt-28 pb-16 px-4 md:px-6">
+      <Seo page="faq"></Seo>
       <div className="max-w-6xl mx-auto">
         {/* ── Page Heading ── */}
         <div className="text-center mb-16">

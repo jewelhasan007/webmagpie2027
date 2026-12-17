@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { PROJECTS } from '../constants';
 import { ArrowUpRight } from 'lucide-react';
+import Seo from './Seo';
 
 /* ─────────────────────────────────────────────
    DESIGN TOKENS (shared with OurServices, FeaturedWork, Navbar, Footer ...)
@@ -35,6 +36,7 @@ const Portfolio = ({ embedded = false }) => {
         embedded ? 'py-12 sm:py-14 md:py-20' : 'pb-16 pt-28 md:pb-20 md:pt-32'
       }`}
     >
+      <Seo page="portfolio"></Seo>
       <div className="mx-auto w-full max-w-[1800px]">
         {/* HEADER */}
         <div className="mb-8 flex flex-col gap-4 px-1 sm:flex-row sm:items-end sm:justify-between md:mb-10">

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Check } from 'lucide-react';
 import { cn } from '../lib/utils';
+import Seo from './Seo';
 
 /* ─────────────────────────────────────────────
    DESIGN TOKENS (shared with Contact + Navbar)
@@ -105,6 +106,7 @@ const PricingPackages = () => {
 
   return (
     <section className="bg-[#f0f0ee] text-[#1c1c1c] min-h-screen pt-28 pb-16 px-4 md:px-6">
+      <Seo page="pricing"></Seo>
       <div className="max-w-6xl mx-auto">
         {/* ── Page Heading ── */}
         <div className="text-center mb-16">

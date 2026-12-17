@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { MapPin, Send, Loader2, Check, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { navLinks } from "../components/Navbar6";
+import Seo from "./Seo";
 
 /* ─────────────────────────────────────────────
    DESIGN TOKENS
@@ -107,6 +108,7 @@ const Contact = () => {
 
   return (
     <div className="pt-28 pb-16 px-4 md:px-6 bg-[#f0f0ee] min-h-screen text-[#1c1c1c]">
+     <Seo page="contact"></Seo>
       <div className="max-w-6xl mx-auto">
         {/* ── Page Heading ── */}
         <div className="text-center mb-16">

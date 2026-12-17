@@ -24,7 +24,7 @@ const VIDEO_SRC = '/videos/webmagpie-hero.mp4'; // local file: public/videos/web
    but anyone with the link / your website can watch it.
    When YOUTUBE_URL is filled, it is used instead of the local MP4.
    Leave it '' to use the local MP4. */
-const YOUTUBE_URL = 'https://www.youtube.com/shorts/o3-eG7Wy2X8';
+const YOUTUBE_URL = 'https://www.youtube.com/shorts/d-b1ZX3sW-g';
 
 const getYouTubeId = (url) => {
   const match = String(url).match(
@@ -67,7 +67,7 @@ const services = [
   'Business Websites',
   'Landing Pages',
   'E-Commerce & Shopify',
-  'MERN / Next.js Web Apps',
+  'SEO & Digital Marketing',
 ];
 
 const Hero = () => {
