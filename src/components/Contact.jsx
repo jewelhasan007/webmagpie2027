@@ -49,8 +49,8 @@ const contactRows = [
     note: "Mon – Fri, 9am – 6pm EST",
   },
   {
-    label: "Studio",
-    values: [{ text: "123 Innovation Drive, Suite 400" }, { text: "San Francisco, CA 94103" }],
+    label: "Mail",
+    values: [{ text: "Dhaka, Bangladesh" }, { text: "Dhaka, BN 1200" }],
   },
 ];
 
@@ -372,9 +372,10 @@ const Contact = () => {
 
         {/* ── Map (greyscale to stay in palette) ── */}
         <div className="relative h-[320px] rounded-2xl overflow-hidden bg-[#e5e5e3]">
+          
           <iframe
             title="WebMagpie studio location"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019297806766!2d-122.406417!3d37.785089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808580898a683039%3A0x400ca147475c44b!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1647351234567!5m2!1sen!2sus"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d233668.0639689833!2d90.25487663557921!3d23.78075303067276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b087026b81%3A0x8fa563bbdd5904c2!2sDhaka%2C%20Bangladesh!5e0!3m2!1sen!2sus!4v1797488614239!5m2!1sen!2sus"
             width="100%"
             height="100%"
             style={{ border: 0 }}
@@ -385,7 +386,7 @@ const Contact = () => {
           />
           <div className="pointer-events-none absolute left-4 bottom-4 flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-medium shadow-lg">
             <MapPin size={14} />
-            123 Innovation Drive, San Francisco
+            Dhaka, Bangladesh
           </div>
         </div>
 
