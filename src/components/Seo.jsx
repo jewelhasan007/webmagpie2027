@@ -11,7 +11,7 @@ const OG_IMAGE = `${SITE}/images/webmagpie-og.jpg`; // 1200x630, put in public/i
 export const seoPages = {
   home: {
     path: '/',
-    title: 'WebMagpie | Web Design & MERN Stack Development Agency',
+    title: 'WebMagpie | Modern Web Development & Digital Marketing Agency',
     description:
       'WebMagpie designs and builds all types of websites and web apps — business websites, e-commerce, landing pages and custom MERN Stack applications. Clear pricing from $499.',
   },
